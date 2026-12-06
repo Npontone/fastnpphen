@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "npphen_fast"
+version = "0.1.0"
+description = "Fast C++ port of the R package npphen 2.0.1 (land surface phenology and anomaly detection)"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "GPL-3.0-or-later" }
+dependencies = ["numpy"]
+classifiers = [
+    "Operating System :: Microsoft :: Windows",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: GIS",
+]
+
+[project.urls]
+Homepage = "https://github.com/Npontone/fastnpphen"
+
+[tool.setuptools]
+packages = ["npphen_fast"]
+
+[tool.setuptools.package-data]
+npphen_fast = ["npphenfast.dll"]

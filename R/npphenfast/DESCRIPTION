@@ -1,0 +1,17 @@
+Package: npphenfast
+Type: Package
+Title: Fast Drop-in Port of 'npphen' (Phenology and Anomaly Detection)
+Version: 0.1.0
+Author: Nicholas Pontone [aut] (C++ port);
+    Roberto O. Chávez, Sergio A. Estay, José A. Lastra, Carlos G. Riquelme (npphen);
+    Tarn Duong (ks)
+URL: https://github.com/Npontone/fastnpphen
+BugReports: https://github.com/Npontone/fastnpphen/issues
+Description: C++ reimplementation of npphen 2.0.1 (Chavez et al. 2023,
+    <doi:10.3390/rs15010073>) including the parts of 'ks' it uses (Hpi plug-in
+    bandwidth, binned/exact 2-D KDE). Same function names and arguments; the raster
+    functions are multi-threaded. Ships a prebuilt Windows x64 (AVX2) DLL.
+License: GPL (>= 3)
+Imports: terra, lubridate, graphics, grDevices
+Encoding: UTF-8
+NeedsCompilation: no

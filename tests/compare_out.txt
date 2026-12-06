@@ -1,0 +1,5 @@
+calls: 360   identical: 360   not identical: 0
+ [1] case       fun        n          h          identical  same_na   
+ [7] n_val_diff len        maxabs     note      
+<0 rows> (or 0-length row.names)
+total time  npphen: 569.1 s   npphenfast: 3.96 s   speedup x144

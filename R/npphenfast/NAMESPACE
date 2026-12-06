@@ -1,0 +1,3 @@
+useDynLib(npphenfast)
+export(Phen, PhenKplot, PhenMap, ExtremeAnom, ExtremeAnoMap, npp_hpi, npp_kde)
+importFrom(graphics, plot, axis, image, contour, lines)

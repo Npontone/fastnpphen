@@ -1,0 +1,14 @@
+# build intermediates (the DLLs inside R/ and python/ are committed on purpose)
+build/
+dev/
+*.obj
+*.exe
+*.exp
+*.lib
+*.pdb
+__pycache__/
+*.egg-info/
+python/build/
+python/dist/
+.Rhistory
+.RData
