@@ -1,6 +1,6 @@
 # fastnpphen
 
-A C++ port of the R package [**npphen 2.0.1**](https://CRAN.R-project.org/package=npphen)
+An experimental C++ port of the R package [**npphen 2.0.1**](https://CRAN.R-project.org/package=npphen)
 (Chávez et al., 2023), which estimates vegetation phenology and anomalies
 from remote-sensing time series. It also ports the parts of [**ks 1.15**](https://CRAN.R-project.org/package=ks)
 that npphen depends on: `ks::Hpi` with the SAMSE pilot, and `ks::kde`, both binned and
